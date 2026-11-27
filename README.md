@@ -59,6 +59,7 @@ Google-presence pages (like this profile), Telegram customer-service bots, landi
 - **سوبر ماركت أبو علي** — online supermarket, Ras El-Bar: https://www.aboalimarket.online
 - **متجر الجوكر** — online store: https://www.eljoker.online
 - **عالم البحار** — online fish store (same WhatsApp-order system)
+- **مصنع أبو رشاد للأثاث والديكور** — furniture factory website, Damietta: https://abo-rashad.netlify.app
 - Smart restaurant system (GPS + smart tables)
 
 ## 🤖 Telegram bots — بوتات تليجرام
@@ -72,6 +73,9 @@ Google-presence pages (like this profile), Telegram customer-service bots, landi
 ## 🔗 Official links
 
 - Official profile: https://hotgpt.pro/waheed/
+- English profile (Vercel): https://waheed-elfar.vercel.app
+- Arabic bio & works (Netlify): https://waheedelfar.netlify.app
+- Services (Cloudflare): https://waheed-elfar.pages.dev
 - Personal blog: https://waheedelfar.blogspot.com
 - LinkedIn: https://www.linkedin.com/in/waheed-elfar/
 - Instagram: https://www.instagram.com/orvnza

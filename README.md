@@ -8,6 +8,8 @@ Waheed Elfar is an Egyptian entrepreneur and digital product developer, founder 
 
 🌐 **Official profile (everything in one page): https://hotgpt.pro/waheed/**
 
+**ORVNZA Press** — Arabic press release distribution and Arabic digital publishing across 80 newspapers and websites in 4 languages: https://press.orvnza.me · توزيع البيانات الصحفية والنشر الرقمي العربي عبر ٨٠ صحيفة وموقعًا بـ٤ لغات.
+
 ---
 
 ## 📚 Books — كتب من تأليف وإنتاج وحيد الفار

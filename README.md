@@ -8,7 +8,7 @@ Waheed Elfar is an Egyptian entrepreneur and digital product developer, founder 
 
 🌐 **Official profile (everything in one page): https://hotgpt.pro/waheed/**
 
-**ORVNZA Press** — press release distribution and digital publishing across 122 outlets and publishing destinations in three networks (ORVNZA.me, OctoPres.me and ORVNZA.site) in 5 languages: https://press.orvnza.me · توزيع البيانات الصحفية والنشر الرقمي عبر ١٢٢ منفذًا ووجهة نشر في ثلاث شبكات (ORVNZA.me وOctoPres.me وORVNZA.site) بـ٥ لغات.
+ORVNZA Group — three automated media networks, 122 publishing destinations in 5 languages, running around the clock at near-zero operating cost. · ORVNZA Group — 3 شبكات إعلامية مؤتمتة بـ122 منفذ نشر في 5 لغات، تعمل على مدار الساعة بتكلفة تشغيل شبه صفرية. Press portal: https://press.orvnza.me
 
 ---
 
